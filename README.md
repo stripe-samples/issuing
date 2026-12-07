@@ -5,6 +5,12 @@ This sample shows you how to integrate with Stripe
 authorizations](https://stripe.com/docs/issuing/controls/real-time-authorizations)
 and [Create cardholders and cards](https://stripe.com/docs/issuing/cards)
 
+All integrations target Stripe API version `2026-11-18.endive`. Node.js,
+Python, Ruby, and PHP pin it explicitly. Java, Go, and .NET use the API
+version built into their pinned SDK releases. Issuing Elements uses the same
+version in Stripe.js and passes it to the server when creating ephemeral keys.
+Configure webhook endpoints to use `2026-11-18.endive` as well.
+
 # How to run locally
 
 The Stripe CLI is the fastest way to clone and configure a sample to run locally.
