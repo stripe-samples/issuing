@@ -14,7 +14,7 @@ stripe.set_app_info(
     version='0.0.1',
     url='https://github.com/stripe-samples')
 
-stripe.api_version = '2026-10-28.endive'
+stripe.api_version = '2026-11-18.endive'
 # Don't put any keys in code. Use an environment variable (as shown
 # here) or secrets vault to supply keys to your integration.
 #
